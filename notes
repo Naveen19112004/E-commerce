@@ -1,0 +1,16 @@
+🧾 Note on CSS Margin
+
+Margin creates space outside an element’s border.
+
+It defines the distance between elements.
+
+When two divs are stacked vertically,
+
+margin-bottom of the top element and margin-top of the bottom element may collapse —
+meaning only the larger value takes effect.
+
+A negative margin can pull the next element closer or make them overlap.
+
+When elements are side by side (like in flex or inline layout),
+
+The margin moves the element itself in the given direction.
